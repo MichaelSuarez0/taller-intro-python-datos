@@ -19,7 +19,7 @@ de lo más simple a lo más avanzado:
   3. Dashboard interactivo (filtros + gráficos + descarga de CSV)
 
 Cómo correrlo:
-    streamlit run sesiones/sesion_3/dashboard.py
+    streamlit run sesion_3/dashboard.py
 
 Streamlit no es un script normal: cada vez que alguien interactúa con un
 widget, Streamlit vuelve a ejecutar TODO el archivo de arriba hacia abajo.
